@@ -1,0 +1,58 @@
+id	beat	start	end	start_frame	end_frame	words	picture
+s01	HOOK	0.000	2.533	1	76	In this world, everyone is born holding a red balloon,	Street full of people, every one holding a red balloon
+s02	HOOK	2.533	4.233	77	127	and if you let go, you disappear.	A man opens his hand and fades away
+s03	HOOK	4.233	5.700	128	171	Last night, my little sister's balloon	Pip asleep, balloon above her bed, moonlight
+s04	HOOK	5.700	7.533	172	226	grew bigger than our bedroom.	The balloon swells until it fills the room
+s05	YOU SEE	7.533	9.367	227	281	You see, big balloons mean you're special.	Small, medium and huge balloon side by side
+s06	YOU SEE	9.367	10.467	282	314	The mayor's is house-sized,	Low angle: mayor, gold balloon the size of a house
+s07	YOU SEE	10.467	11.500	315	345	so everyone bows.	Townspeople bow to the mayor
+s08	YOU SEE	11.500	12.733	346	382	My teacher's is grape-sized,	Close-up: a balloon as small as a grape
+s09	YOU SEE	12.733	13.767	383	413	so nobody listens.	Teacher talking, kids turn their backs
+s10	YOU SEE	13.767	14.600	414	438	And Mr. Porter	Mr. Porter waves, very happy
+s11	YOU SEE	14.600	15.967	439	479	ties his to a sandwich.	Balloon string tied to a giant sandwich
+s12	BUT	15.967	16.667	480	500	But I'm Milo,	Milo close-up
+s13	BUT	16.667	18.033	501	541	and my only job is Pip.	Milo points at Pip
+s14	BUT	18.033	19.500	542	585	She's six, scared of everything,	Pip close-up, big eyes
+s15	BUT	19.500	20.167	586	605	even frogs.	Pip jumps at a tiny frog
+s16	BUT	20.167	21.867	606	656	so every night I tie her string on,	Milo ties the string round her wrist
+s17	BUT	21.867	22.867	657	686	twice.	Macro: two knots on the wrist
+s18	TURN	22.867	24.867	687	746	Then on Friday, the mayor knocks on our door.	Mayor knocks on the blue house
+s19	TURN	24.867	26.200	747	786	"Congratulations!" he says.	Mayor, huge grin, arms wide
+s20	TURN	26.200	28.033	787	841	"A balloon that big goes to Sky City."	He points up at the sky
+s21	TURN	28.033	30.167	842	905	Sky City is where the special people live.	Poster: a shining city on clouds
+s22	TURN	30.167	31.667	906	950	Nobody has ever come back.	Wall of faded portraits
+s23	TURN	31.667	32.967	951	989	Because why would you?	Milo shrugs, unsure
+s24	ESCALATION	32.967	33.500	990	1005	At sunset,	Sunset over the town, stage
+s25	ESCALATION	33.500	34.500	1006	1035	the whole town claps.	Crowd clapping
+s26	ESCALATION	34.500	36.000	1036	1080	Everyone tells her to smile.	Townspeople with giant grins, Pip not smiling
+s27	ESCALATION	36.000	36.833	1081	1105	Pip's balloon swells.	Balloon grows above her on the stage
+s28	ESCALATION	36.833	38.100	1106	1143	Her shoes lift off the road.	Feet leave the ground
+s29	ESCALATION	38.100	39.000	1144	1170	Then I see it.	Milo's eyes go wide
+s30	ESCALATION	39.000	40.400	1171	1212	Her balloon opens one eye.	Balloon: one eye
+s31	ESCALATION	40.400	41.167	1213	1235	Then another.	Balloon: two eyes
+s32	ESCALATION	41.167	42.367	1236	1271	Then it smiles.	Balloon: toothy grin
+s33	ESCALATION	42.367	43.400	1272	1302	"Milo!" she screams.	Pip screaming, tears
+s34	ESCALATION	43.400	44.500	1303	1335	I run. I jump.	Milo sprints and leaps
+s35	ESCALATION	44.500	45.667	1336	1370	I grab her ankle.	His hand on her ankle
+s36	TWIST	45.667	46.933	1371	1408	And now we're both going up,	Both dangling, town shrinking
+s37	TWIST	46.933	48.133	1409	1444	past the roofs, past the birds,	Roofs drop away, birds pass
+s38	TWIST	48.133	49.900	1445	1497	and there is no city up here.	Empty endless sky
+s39	TWIST	49.900	51.200	1498	1536	Only empty shoes, drifting.	Dozens of shoes floating
+s40	TWIST	51.200	52.867	1537	1586	The balloons never kept us alive.	Evil balloon fills the frame
+s41	TWIST	52.867	55.200	1587	1656	They were waiting until they could carry us away.	Many grinning balloons circle
+s42	TWIST	55.200	56.000	1657	1680	"Pip, let go!"	Milo shouting
+s43	TWIST	56.000	56.933	1681	1708	"I'll disappear!"	Pip crying, gripping the string
+s44	PAYOFF	56.933	57.833	1709	1735	So I go first.	Milo, determined, holds up his own string
+s45	PAYOFF	57.833	58.833	1736	1765	I open my hand.	Macro: hand opens, string slips away
+s46	PAYOFF	58.833	60.067	1766	1802	One. Two. Three.	Milo eyes shut, then one opens
+s47	PAYOFF	60.067	61.267	1803	1838	I'm still here.	Milo smiles, his balloon flies off
+s48	PAYOFF	61.267	62.767	1839	1883	Pip looks at me, and lets go.	Pip lets go, both start to drop
+s49	PAYOFF	62.767	64.133	1884	1924	We bounce off the mayor's balloon,	Bounce on the giant gold balloon
+s50	PAYOFF	64.133	66.167	1925	1985	and splash into the fountain, totally fine.	Splash, both laughing
+s51	PAYOFF	66.167	67.300	1986	2019	The whole town stares.	Shocked faces in a row
+s52	PAYOFF	67.300	68.767	2020	2063	Then my teacher opens her hand.	Teacher lets go of the grape balloon
+s53	PAYOFF	68.767	69.633	2064	2089	Then everyone.	Hundreds of balloons rise
+s54	PAYOFF	69.633	71.467	2090	2144	All except the mayor. We wave.	Mayor floats away, kids wave
+s55	END	71.467	72.533	2145	2176	Now when Pip gets scared,	Night, bedroom, Pip worried
+s56	END	72.533	73.600	2177	2208	she still holds on tight.	Her hand reaches out
+s57	END	73.600	74.967	2209	2249	To me.	Pip holds Milo's hand, both smile
