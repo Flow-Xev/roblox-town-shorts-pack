@@ -1,3 +1,8 @@
+=== REFERENCE FIRST — READ REFERENCE.md BEFORE ANYTHING (Zaid, 2026-12-28) ===
+REFERENCE.mp4 in this repo is THE reference video. Learn from this video. Style EXACTLY like it, script structure exactly like it, voice style and audio effects like it. Full beat-by-beat breakdown + transcript: REFERENCE.md + REFERENCE-transcript.txt.
+AUDIO RULE: ONLY create the video for now. Do NOT add voice/narration until the user specifically tells you about audio — only then add voice. BUT audio effects SHOULD be added now: SFX + background music like the reference.
+Script system (from reference): price-list hook (buy monsters with years: 20/30/60) -> zero = turn to stone -> hero exception (80 years vs 1 day) + joke -> buried secret clue -> cheap monster reveal (costs 1 second, chooses which) -> everybody laughs, king steps back -> arena deal + midnight deadline -> power reveal -> training 1st/10th/100th -> bells, 1 hour left -> opponent power stated -> trick win -> reward stolen, king knows secret -> countdown cliffhanger 3-2-1-ZERO. Original story, same system, never copy reference story/assets.
+
 === FULL PROMPT FOR ANTIGRAVITY — ROBLOX TOWN/WORLD SHORTS FACTORY ===
 Copy everything below into Antigravity. It must build the whole system, then make videos.
 
@@ -22,7 +27,7 @@ Example that worked: "Hold On" — everyone born holding a red balloon, let go =
 Write STORY.md, story.txt (narration only), shots.tsv (50-60 shots), phrases/words timing. Retention: open loop every 10-15s, pattern interrupt every ~3s, visual change every 1-2s, payoff twist at ~75%, loop ending.
 
 --- 4. VOICE / AUDIO ---
-Voice first, timing drives everything. Best free: Kokoro-82M local TTS or edge-tts; ElevenLabs only if I give login. Narration ~74s, loudnorm -14 LUFS. Music: royalty-free/CC with license saved (e.g. Kevin MacLeod CC BY, attribution in description), ducked under voice but AUDIBLE (measure music stem vs voice stem; music mean about -21dB vs voice -18dB — never -36dB inaudible). SFX: CC0 packs from GitHub (Kenney interface/impact/digital, Freesound CC0) — whoosh, pop, coin, crash, shatter, riser on every action, licenses recorded. Beat-sync cuts with Librosa.
+AUDIO RULE: video only for now — NO narration voice until user specifically tells you about audio; music + SFX always added (see REFERENCE.md). When voice is approved: voice first, timing drives everything. Best free: Kokoro-82M local TTS or edge-tts; ElevenLabs only if I give login. Narration ~74s, loudnorm -14 LUFS. Music: royalty-free/CC with license saved (e.g. Kevin MacLeod CC BY, attribution in description), ducked under voice but AUDIBLE (measure music stem vs voice stem; music mean about -21dB vs voice -18dB — never -36dB inaudible). SFX: CC0 packs from GitHub (Kenney interface/impact/digital, Freesound CC0) — whoosh, pop, coin, crash, shatter, riser on every action, licenses recorded. Beat-sync cuts with Librosa.
 
 --- 5. ANIMATION / EDITING RULES (learned from mistakes — follow exactly) ---
 - Motion-designed world, not text slides: character reacts every scene, UI props, cards, diagrams, camera pan/zoom/punch-in, depth blur, glow, stagger entrances 60-110ms.
